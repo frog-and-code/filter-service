@@ -116,7 +116,7 @@ def main():
     context = zmq.Context()
     socket = context.socket(zmq.REP)
     socket.bind(address)
-    print(f"Randomization service listening on {address}")
+    print(f"Filter service listening on {address}")
 
     try: 
         while True:
